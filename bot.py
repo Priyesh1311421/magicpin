@@ -70,13 +70,13 @@ async def healthz() -> dict[str, Any]:
 async def metadata() -> dict[str, Any]:
     return {
         "team_name": "Vera-Next",
-        "team_members": ["Antigravity"],
+        "team_members": ["Priyesh Chaudhari"],
         "model": DEFAULT_MODEL,
         "approach": (
             "4-context grounded composer with trigger-kind routing, category voice/taboo "
             "enforcement, post-LLM validation, and stateful multi-turn intent/auto-reply handling"
         ),
-        "contact_email": "team@example.com",
+        "contact_email": "priyesh.chaudhari.ug23@nsut.ac.in",
         "version": "1.0.0",
         "submitted_at": "2026-04-26T08:00:00Z",
     }
